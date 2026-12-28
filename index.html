@@ -1,227 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jalaldeen Mohamed Adil | Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <style>
-       
-    </style>
-    <link rel="icon" href="logo.jpg" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jalaldeen Mohamed Adil | Full-Stack and Backend Developer</title>
+  <meta name="description" content="Full-stack and backend developer in Colombo, Sri Lanka. 20 projects with Laravel, React, Node.js, Python and Java, all with public source code.">
+  <meta property="og:title" content="Jalaldeen Mohamed Adil, Full-Stack and Backend Developer">
+  <meta property="og:description" content="20 projects with Laravel, React, Node.js, Python and Java, all with public source code.">
+  <meta property="og:image" content="https://adiltec.github.io/Jalaldeen-Mohamed-Adil.github.io/sarfan.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');</script>
 </head>
 <body>
-    <!-- Header & Navigation -->
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">Jalaldeen<span>Adil</span></div>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <button class="theme-toggle" id="themeToggle">
-                        <i class="fas fa-moon"></i>
-                    </button>
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <a class="skip" href="#work">Skip to projects</a>
+  <header class="top">
+    <a class="name" href="#home">Mohamed Adil</a>
+    <nav aria-label="Main"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="home">
-        <div class="container hero">
-            <div class="hero-content">
-                <h1>Jalaldeen Mohamed Adil</h1>
-                <h2>IT Professional & Developer</h2>
-                <p>I'm a passionate IT professional with expertise in software development, system administration, and IT solutions. I enjoy turning complex problems into simple, beautiful solutions.</p>
-                <a href="#contact" class="btn">Get In Touch</a>
-            </div>
-            <div class="hero-image">
-                <!-- Replace with your actual photo -->
-                <img src="sarfan.jpg" alt="Jalaldeen Mohamed Adil">
-            </div>
-        </div>
+  <main>
+    <section class="hero" id="home">
+      <img class="me" src="sarfan.jpg" width="626" height="748" alt="Jalaldeen Mohamed Adil in a dark suit and sunglasses" fetchpriority="high">
+      <div class="intro">
+        <h1>Jalaldeen Mohamed Adil</h1>
+        <p class="role">Full-stack and backend developer in Colombo, Sri Lanka</p>
+        <p>I build business software: loans, stock, payroll, bookings and online shops. You can read the source code of every project here.</p>
+        <p class="actions"><a class="button" href="#work">See my projects</a><a class="button line" href="#contact">Contact me</a></p>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="section-title">
-                <h2>About Me</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Hello! I'm Jalaldeen Mohamed Adil, an IT professional with experience in software development, system administration, and IT solutions. I have a strong background in developing web applications, managing networks, and providing technical support.</p>
-                    <p>I completed my HNDIT and have hands-on experience with various programming languages and frameworks including JavaScript, Python, PHP, and React. I'm passionate about creating efficient, scalable, and user-friendly solutions.</p>
-                    <p>When I'm not coding, you can find me exploring new technologies, contributing to open source projects, or sharing my knowledge through blogging and mentoring.</p>
-                </div>
-                <div class="about-skills">
-                    <div class="skill">
-                        <div class="skill-name">
-                            <span>Web Development</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 90%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <div class="skill-name">
-                            <span>System Administration</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 85%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <div class="skill-name">
-                            <span>Database Management</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 80%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <div class="skill-name">
-                            <span>IT Support</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-level" style="width: 95%;"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="numbers" aria-label="In numbers">
+      <p><b>20</b> projects with public code</p>
+      <p><b>5</b> programming languages</p>
+      <p><b>220+</b> automated tests</p>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="container">
-            <div class="section-title">
-                <h2>My Projects</h2>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-img">
-                        <i class="fas fa-desktop"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>E-Commerce Website</h3>
-                        <p>A fully responsive e-commerce platform built with React and Node.js with payment integration.</p>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Monitoring System</h3>
-                        <p>A media monitoring and analysis system for tracking digital content across platforms.</p>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-img">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Mobile POS App</h3>
-                        <p>A point-of-sale application for retail businesses with inventory management.</p>
-                    </div>
-                </div>
-            </div>
+    <section class="band" id="work">
+      <h2>Selected projects</h2>
+      <article class="feature">
+        <a class="shot" href="https://github.com/Adiltec/ledgerpro-loan-credit-management" tabindex="-1" aria-hidden="true"><img src="img/ledgerpro-loan-credit-management.webp" width="1200" height="800" loading="lazy" alt="Screenshot of LedgerPro"></a>
+        <div>
+          <p class="stack">Laravel, MySQL</p>
+          <h3>LedgerPro</h3>
+          <p class="lead">Loan and credit management for a small lender</p>
+          <p>Shows who owes money today. It plans the monthly installments, accepts part payments and tracks what is overdue.</p>
+          <ul><li>Installment schedules and balances</li><li>Reports as PDF, Excel or CSV</li><li>Search by name, phone or customer code</li></ul>
+          <a class="link" href="https://github.com/Adiltec/ledgerpro-loan-credit-management">See the code of LedgerPro <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
         </div>
+      </article>
+      <article class="feature">
+        <a class="shot" href="https://github.com/Adiltec/restaurant-ordering-system" tabindex="-1" aria-hidden="true"><img src="img/restaurant-ordering-system.webp" width="1200" height="800" loading="lazy" alt="Screenshot of Lagoon Kitchen"></a>
+        <div>
+          <p class="stack">React, TypeScript, Express, PostgreSQL</p>
+          <h3>Lagoon Kitchen</h3>
+          <p class="lead">Restaurant ordering, from the table to the kitchen</p>
+          <p>Guests order from their table, the kitchen sees it within seconds, and the manager sees what was sold.</p>
+          <ul><li>The server works out every price</li><li>A double click never makes two orders</li><li>Separate pages for guests, kitchen and manager</li></ul>
+          <a class="link" href="https://github.com/Adiltec/restaurant-ordering-system">See the code of Lagoon Kitchen <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+      </article>
+      <article class="feature">
+        <a class="shot" href="https://github.com/Adiltec/project-task-management-system" tabindex="-1" aria-hidden="true"><img src="img/project-task-management-system.webp" width="1200" height="800" loading="lazy" alt="Screenshot of TaskFlow"></a>
+        <div>
+          <p class="stack">React, Laravel, MySQL</p>
+          <h3>TaskFlow</h3>
+          <p class="lead">A Kanban board for teams</p>
+          <p>Projects, deadlines, comments and notifications. Cards move by dragging, or from a menu on a phone or keyboard.</p>
+          <ul><li>Only members can see a project</li><li>Priorities and due dates</li><li>Notifications for new tasks and comments</li></ul>
+          <a class="link" href="https://github.com/Adiltec/project-task-management-system">See the code of TaskFlow <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+      </article>
+      <article class="feature">
+        <a class="shot" href="https://github.com/Adiltec/analytics-dashboard" tabindex="-1" aria-hidden="true"><img src="img/analytics-dashboard.webp" width="1200" height="800" loading="lazy" alt="Screenshot of Sales dashboard"></a>
+        <div>
+          <p class="stack">React, TypeScript, Python, FastAPI</p>
+          <h3>Sales dashboard</h3>
+          <p class="lead">Turns a CSV file into answers</p>
+          <p>Upload sales and see revenue, orders and best products for any period, region or category.</p>
+          <ul><li>Charts drawn without a chart library</li><li>Shows which lines of a file are wrong</li><li>The same order is never counted twice</li></ul>
+          <a class="link" href="https://github.com/Adiltec/analytics-dashboard">See the code of Sales dashboard <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+      </article>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>Contact Me</h2>
-            </div>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>aathilsarfan2000@gmail.com</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <span>+94 75 7060 965</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Colombo, Sri Lanka</span>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-globe"></i>
-                        <span>www.Mohamedadil.com</span>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" placeholder="Your Name">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" placeholder="Your Email">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" rows="5" placeholder="Your Message"></textarea>
-                        </div>
-                        <button type="submit" class="btn">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <section class="band more" id="more">
+      <div class="more-head">
+        <h2>More projects</h2>
+        <div class="filters" role="group" aria-label="Filter by technology"><button type="button" aria-pressed="true" data-filter="All">All</button><button type="button" aria-pressed="false" data-filter="Laravel">Laravel</button><button type="button" aria-pressed="false" data-filter="React">React</button><button type="button" aria-pressed="false" data-filter="TypeScript">TypeScript</button><button type="button" aria-pressed="false" data-filter="Node.js">Node.js</button><button type="button" aria-pressed="false" data-filter="Python">Python</button><button type="button" aria-pressed="false" data-filter="Java">Java</button><button type="button" aria-pressed="false" data-filter="WordPress">WordPress</button></div>
+      </div>
+      <p id="count" class="sr" role="status"></p>
+      <ul class="cards">
+      <li class="card" data-stack="React, Laravel, MySQL">
+        <a href="https://github.com/Adiltec/fullstack-ecommerce-platform">
+          <img src="img/fullstack-ecommerce-platform.webp" width="1200" height="800" loading="lazy" alt="Screenshot of ShopFront">
+          <h3>ShopFront <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Online shop with cart, checkout, stock and test-mode payments.</p>
+          <p class="stack">React, Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Laravel, MySQL">
+        <a href="https://github.com/Adiltec/inventory-stock-management">
+          <img src="img/inventory-stock-management.webp" width="1200" height="800" loading="lazy" alt="Screenshot of StockPilot">
+          <h3>StockPilot <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Products, purchases and sales, with barcodes and low-stock alerts.</p>
+          <p class="stack">Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Laravel, MySQL">
+        <a href="https://github.com/Adiltec/hr-employee-management-system">
+          <img src="img/hr-employee-management-system.webp" width="1200" height="800" loading="lazy" alt="Screenshot of PeopleDesk">
+          <h3>PeopleDesk <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Attendance, leave and monthly payroll with EPF and ETF.</p>
+          <p class="stack">Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="React, Laravel, MySQL">
+        <a href="https://github.com/Adiltec/construction-boq-estimator">
+          <img src="img/construction-boq-estimator.webp" width="1200" height="800" loading="lazy" alt="Screenshot of QuantBuild">
+          <h3>QuantBuild <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Builds a bill of quantities and works out the final price.</p>
+          <p class="stack">React, Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Laravel, MySQL">
+        <a href="https://github.com/Adiltec/customer-relationship-management">
+          <img src="img/customer-relationship-management.webp" width="1200" height="800" loading="lazy" alt="Screenshot of LeadBook">
+          <h3>LeadBook <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>A sales pipeline with leads, follow-ups and reports.</p>
+          <p class="stack">Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Laravel, MySQL">
+        <a href="https://github.com/Adiltec/appointment-booking-system">
+          <img src="img/appointment-booking-system.webp" width="1200" height="800" loading="lazy" alt="Screenshot of BookWell">
+          <h3>BookWell <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Finds free times from working hours, days off and bookings.</p>
+          <p class="stack">Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Laravel, MySQL">
+        <a href="https://github.com/Adiltec/online-learning-management-system">
+          <img src="img/online-learning-management-system.webp" width="1200" height="800" loading="lazy" alt="Screenshot of LearnTrack">
+          <h3>LearnTrack <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Courses, quizzes and PDF certificates that can be checked.</p>
+          <p class="stack">Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Laravel, MySQL">
+        <a href="https://github.com/Adiltec/it-helpdesk-ticketing-system">
+          <img src="img/it-helpdesk-ticketing-system.webp" width="1200" height="800" loading="lazy" alt="Screenshot of HelpPoint">
+          <h3>HelpPoint <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>IT support tickets with time limits, notes and a full history.</p>
+          <p class="stack">Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="React, Laravel, MySQL">
+        <a href="https://github.com/Adiltec/job-portal">
+          <img src="img/job-portal.webp" width="1200" height="800" loading="lazy" alt="Screenshot of JobLink">
+          <h3>JobLink <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Companies post vacancies, and people apply with a CV.</p>
+          <p class="stack">React, Laravel, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="React, Node.js, WebSockets">
+        <a href="https://github.com/Adiltec/realtime-chat-app">
+          <img src="img/realtime-chat-app.webp" width="1200" height="800" loading="lazy" alt="Screenshot of Real-time chat">
+          <h3>Real-time chat <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Live rooms with typing notices and an online list.</p>
+          <p class="stack">React, Node.js, WebSockets</p>
+        </a>
+      </li>
+      <li class="card" data-stack="React, TypeScript, Python, FastAPI">
+        <a href="https://github.com/Adiltec/expense-tracker">
+          <img src="img/expense-tracker.webp" width="1200" height="800" loading="lazy" alt="Screenshot of Expense tracker">
+          <h3>Expense tracker <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Spending by category, with a monthly budget for each.</p>
+          <p class="stack">React, TypeScript, Python, FastAPI</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Node.js, Express, Redis">
+        <a href="https://github.com/Adiltec/url-shortener">
+          <img src="img/url-shortener.webp" width="1200" height="800" loading="lazy" alt="Screenshot of URL shortener">
+          <h3>URL shortener <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Short links with expiry dates and daily click counts.</p>
+          <p class="stack">Node.js, Express, Redis</p>
+        </a>
+      </li>
+      <li class="card" data-stack="WordPress, PHP, MySQL">
+        <a href="https://github.com/Adiltec/wordpress-business-website">
+          <img src="img/wordpress-business-website.webp" width="1200" height="800" loading="lazy" alt="Screenshot of BrightPath">
+          <h3>BrightPath <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>A custom business theme that needs no plugins.</p>
+          <p class="stack">WordPress, PHP, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Java, Spring Boot, MySQL">
+        <a href="https://github.com/Adiltec/library-management-api">
+          <div class="routes" aria-hidden="true"><span><b>POST</b> /api/auth/login</span><span><b>GET</b> /api/books</span><span><b>POST</b> /api/books/{id}/borrow</span><span><b>POST</b> /api/loans/{id}/renew</span></div>
+          <h3>Library API <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Loans, renewals and late fees. The last copy goes to one person.</p>
+          <p class="stack">Java, Spring Boot, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Node.js, TypeScript, Express, MySQL">
+        <a href="https://github.com/Adiltec/rest-api-node-express">
+          <div class="routes" aria-hidden="true"><span><b>POST</b> /api/auth/login</span><span><b>GET</b> /api/events</span><span><b>GET</b> /api/events/:id</span><span><b>POST</b> /api/events/:id/registration</span></div>
+          <h3>Events API <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Admins publish events and members register for them.</p>
+          <p class="stack">Node.js, TypeScript, Express, MySQL</p>
+        </a>
+      </li>
+      <li class="card" data-stack="Python, Django">
+        <a href="https://github.com/Adiltec/blog-api">
+          <div class="routes" aria-hidden="true"><span><b>POST</b> /api/auth/token/</span><span><b>GET</b> /api/posts/</span><span><b>GET</b> /api/posts/{slug}/</span><span><b>GET</b> /api/auth/me/</span></div>
+          <h3>Blog API <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></h3>
+          <p>Several authors, with drafts, scheduled posts and comments.</p>
+          <p class="stack">Python, Django</p>
+        </a>
+      </li>
+      </ul>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="social-links">
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-facebook"></i></a>
-            </div>
-            <p>&copy; 2023 Jalaldeen Mohamed Adil. All Rights Reserved.</p>
-        </div>
-    </footer>
+    <section class="band about" id="about">
+      <h2>About me</h2>
+      <div>
+        <p class="lead">I am an IT professional who writes software, runs systems and supports the people who use them.</p>
+        <p>I completed my HNDIT. I work on web applications, networks and technical support, so I think about how a system is used and looked after, not only how it is written.</p>
+        <p>Each of my projects has a README that explains how the code works, how to run it, and what it does not do yet.</p>
+      </div>
+      <dl><div><dt>Backend</dt><dd>PHP, Laravel, Node.js, Express, Python, FastAPI, Django, Java, Spring Boot</dd></div><div><dt>Frontend</dt><dd>JavaScript, TypeScript, React, Vite, Bootstrap, HTML, CSS</dd></div><div><dt>Data</dt><dd>MySQL, PostgreSQL, SQLite, Redis</dd></div><div><dt>Also</dt><dd>WordPress themes, REST APIs, WebSockets, automated tests, system administration, IT support</dd></div></dl>
+    </section>
 
-    <script>
-        // Dark/Light Mode Toggle
-        const themeToggle = document.getElementById('themeToggle');
-        const icon = themeToggle.querySelector('i');
-        
-        themeToggle.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
-            if (document.body.classList.contains('dark-mode')) {
-                icon.classList.remove('fa-moon');
-                icon.classList.add('fa-sun');
-            } else {
-                icon.classList.remove('fa-sun');
-                icon.classList.add('fa-moon');
-            }
-        });
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
+    <section class="contact" id="contact">
+      <h2>Have a project or a job in mind?</h2>
+      <a class="mail" href="mailto:aathilsarfan2000@gmail.com">aathilsarfan2000@gmail.com</a>
+      <ul>
+        <li><a href="tel:+94757060965">+94 75 706 0965</a></li>
+        <li><a href="https://github.com/Adiltec">GitHub: Adiltec</a></li>
+        <li>Colombo, Sri Lanka</li>
+      </ul>
+    </section>
+  </main>
+  <footer><span>© 2026 Jalaldeen Mohamed Adil</span><a href="#home">Back to top</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
