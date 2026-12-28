@@ -21,3 +21,26 @@ for (const button of buttons) {
     document.getElementById('count').textContent = `${shown} projects shown`;
   });
 }
+
+// The menu on small screens.
+const menu = document.getElementById('menu');
+const open = document.getElementById('open');
+function showMenu(show) {
+  menu.classList.toggle('open', show);
+  open.setAttribute('aria-expanded', show);
+}
+open.addEventListener('click', () => showMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', () => showMenu(false));
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape') showMenu(false); });
+
+// Marks the part of the page that is on screen in the navigation.
+const links = new Map([...menu.children].map((link) => [link.hash.slice(1), link]));
+const parts = new Map([['home', null], ['work', 'work'], ['more', 'work'], ['services', 'services'], ['about', 'about'], ['contact', 'contact']]);
+const watcher = new IntersectionObserver((entries) => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    for (const link of links.values()) link.removeAttribute('aria-current');
+    links.get(parts.get(entry.target.id))?.setAttribute('aria-current', 'true');
+  }
+}, { rootMargin: '-45% 0px -50%' });
+for (const id of parts.keys()) watcher.observe(document.getElementById(id));
