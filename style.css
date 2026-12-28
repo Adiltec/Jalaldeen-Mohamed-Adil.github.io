@@ -137,3 +137,24 @@ footer { border-top: 1px solid #262a28; display: flex; justify-content: space-be
 .top .start { min-height: 2.75rem; padding-inline: 1.2rem; }
 .start { white-space: nowrap; }
 @media (max-width: 560px) { .top { gap: .15rem; } .name { font-size: 1rem; } .top .start { padding-inline: .75rem; font-size: .875rem; } }
+
+/* The scroll bar (see the end of script.js). Without JavaScript the normal bar stays. */
+.has-rail { scrollbar-width: none; }
+.has-rail body { padding-right: 1.5rem; }
+.has-rail .float { margin-right: 1.5rem; }
+.rail { position: fixed; z-index: 6; inset: 0 0 0 auto; width: 1.5rem; padding-block: .6rem; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; background: var(--night); cursor: grab; touch-action: none; user-select: none; }
+.rail.held { cursor: grabbing; }
+.rail i { width: 3.4rem; height: 2px; border-radius: 2px; background: #59625e; transform: scaleX(calc(.13 + var(--w, 0) * .3)); transform-origin: right; transition: transform .25s, background .25s; }
+.rail i.past { background: var(--mint); }
+.rail:is(:hover, .moving, .held) i { transform: scaleX(calc(.13 + var(--w, 0) * .87)); }
+.rail i { box-shadow: 0 0 0 calc(var(--w, 0) * 1px) #060707; }
+.rail span { position: absolute; right: 4rem; padding: .35rem .85rem; border-radius: 2rem; background: var(--mint); color: #0c0d0d; box-shadow: 0 0 0 2px #060707; font-size: .9375rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; pointer-events: none; opacity: 0; transform: translateX(.75rem); transition: opacity .25s, transform .25s; }
+.rail:is(:hover, .moving, .held) span { opacity: 1; transform: none; }
+
+/* On phones, a mint line under the header shows how far you have read. */
+@supports (animation-timeline: scroll()) {
+  @media (pointer: coarse), (max-width: 47.99rem) {
+    .top::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: var(--mint); transform-origin: left; animation: read linear; animation-timeline: scroll(root); }
+  }
+}
+@keyframes read { from { transform: scaleX(0); } }
